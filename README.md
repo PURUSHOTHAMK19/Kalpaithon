@@ -1,4 +1,5 @@
 JusticeBot - Voice*-to-FIR Drafter (BNSS 2023 compliant)
+> **Project status:** Early-stage prototype for hackathon development. Generated complaint drafts require review by qualified legal professionals or authorised officials.
 
 JusticeBot is an conversational AI tool that addresses the "14-hour gap" problem in crime reporting in India. We use the latest Indic ASR and LLMs to automatically transform a victim's statement into a legally-valid FIR draft.
 
