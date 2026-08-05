@@ -43,7 +43,7 @@ Next Moves (Phase 2 & Beyond)
 3. Multi-Channel Reach (Future Roadmap)
 * WhatsApp API: We'll deploy our bot on WhatsApp, a platform many victims already use.
 * IndicTTS: We plan to use AI4Bharat's Text-to-Speech feature so the drafted FIR can be read back to the victim for verification.
-* - Privacy-preserving case tracking with user-controlled sharing and access for authorised legal-support personnel.
+* Privacy-preserving case tracking with user-controlled sharing and access for authorised legal-support personnel.
 
 ---
 
